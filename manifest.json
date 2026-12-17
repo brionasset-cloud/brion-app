@@ -1,0 +1,33 @@
+{
+  "id": "/p/tools.html",
+  "name": "브리온 설계사 도구함",
+  "short_name": "브리온 도구함",
+  "description": "설계사 상담·청구·고객관리 도구 모음",
+  "lang": "ko",
+  "start_url": "https://brion-tools.blogspot.com/p/tools.html?source=app",
+  "scope": "https://brion-tools.blogspot.com/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#8C6A3E",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
